@@ -1,3 +1,4 @@
-time,volume_reported_spot_usd_1d
-2026-05-20,0
-2026-05-21,0
+time,ReferenceRate,ReferenceRateBTC,ReferenceRateETH,ReferenceRateEUR,ReferenceRateUSD,volume_reported_spot_usd_1d
+2026-05-20,,,,,,0
+2026-05-21,,,,,,0
+2026-05-24,1.12609590843473,0.0000146971791817482,0.00053213909621545,0.970471396585829,1.12609590843473,
