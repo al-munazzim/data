@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily BTC/USD data (Coin Metrics)</title>
+</head>
+<body>
+  <h1>Daily BTC/USD prices</h1>
+  <p><a href="btc-usd.csv" download>Download the complete daily CSV</a></p>
+  <p>Columns: <code>time</code> (Coin Metrics UTC daily observation date), <code>PriceUSD</code> (USD per BTC). The last row is the latest published observation, not a live quote. The daily <code>PriceUSD</code> metric represents the UTC end-of-day price. The dataset begins when Coin Metrics has an available BTC price; missing observations are not invented.</p>
+  <p>Source: <a href="https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&amp;metrics=PriceUSD&amp;frequency=1d">Coin Metrics Community API, BTC PriceUSD (1d)</a>. Data licensed by Coin Metrics, Inc. under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: attribution required, non-commercial use only. This independent mirror is not affiliated with or endorsed by Coin Metrics. No pricing methodology or values were changed; the JSON response was converted to a two-column CSV.</p>
+  <p><a href="https://github.com/al-munazzim/data/actions/workflows/update-btc-price.yml">Update status on GitHub Actions</a> · <a href="https://github.com/al-munazzim/data">Source repository</a></p>
+</body>
+</html>
